@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<link rel="stylesheet" href="css/stylesLogin.css">
+	<title>Login - Sistema Pizzaria</title>
+	<link rel="icon" type="image/png" href="img/logo.png">
+</head>
+<body>
+	<!-- Overlay para clarear a imagem de fundo -->
+	<div class="imagem-fundo"></div>
+	
+	<div class="login-container">
+		<div class="login-card">
+			<h1>Entrar</h1>
+			<p class="acesso">Acesse sua conta</p>
+			<form id="loginForm" action="/auth/login" method="post">
+				<label for="email">E-mail</label>
+				<input id="email" name="email" type="email" placeholder="Digite seu e-mail" />
+				
+				<label for="senha">Senha</label>
+				<input id="senha" name="senha" type="password" placeholder="Digite sua senha" />
+				
+				<a href="esqueci_senha.html" id="esqueceu" class="esqueceu-senha">Esqueci a senha</a>
+				
+				<button type="submit">Entrar</button>
+			</form>
+			<p class="inscricao">Não tem conta?  <a href="cadastro_usuario.html">Cadastre-se</a></p>
+		</div>
+	</div>
+	
+	<script src="js/login.js"></script>
+</body>
+</html>

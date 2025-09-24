@@ -1,0 +1,124 @@
+/* ===========================
+   Estilos para Gerenciar Usuários
+=========================== */
+
+/* Container principal da página */
+#conteudo {
+	padding: 40px 20px;
+	font-family: 'Arial', sans-serif;
+	background: #f5f5f5;
+	min-height: 80vh;
+}
+
+/* Título da página */
+#conteudo h2 {
+	font-size: 26px;
+	margin-bottom: 20px;
+	color: #333;
+}
+
+/* Container da Lista de usuários */
+#usuariosList {
+	overflow-x: auto; /* scroll horizontal se a tabela for larga */
+}
+
+/* Tabela */
+#usuariosList table {
+	width: 100%;
+	border-collapse: collapse;
+	background-color: #fff;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+	border-radius: 5px;
+	overflow: hidden;
+}
+
+/* Cabecalho da tabela */
+#usuariosList th {
+	background-color: #007bff;
+	color: #fff;
+	font-weight: bold;
+	padding: 12px 130px;
+	text-align: left;
+}
+
+/* Células da tabela */
+#usuariosList td {
+	padding: 12px;
+	border-bottom: 1px solid #ddd;
+}
+
+/* Alternância de cores nas linhas */
+#usuariosList tr:nth-child(even) {
+	background-color: #f9f9f9;
+}
+
+/* Botões Deletar */
+#usuariosList button {
+	padding: 5px 10px;
+	background-color: #dc3545;
+	color: #fff;
+	border-radius: 4px;
+	cursor: pointer;
+	font-weight: bold;
+	transition: background-color 0.2s ease;
+}
+
+#usuariosList button:hover {
+	background-color: #c82333;
+}
+
+/* ===== Paginação ===== */
+#paginacao {
+	margin-top: 20px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	font-family: 'Arial', sans-serif;
+}
+
+#paginacao button {
+	padding: 6px 12px;
+	background-color: #007bff;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+	transition: background-color 0.2s ease;
+}
+
+#paginacao button:disabled {
+	background-color: #ccc;
+	cursor: not-allowed;
+}
+
+#paginacao button:hover:not(:disabled) {
+	background-color: #0056b3;
+}
+
+#paginacao span {
+	font-weight: bold;
+	color: #333;
+}
+
+
+/* Responsividade: mantém todos os campos na mesma linha sem scroll horizontal */
+@media screen and (max-width: 660px) {
+	#usuariosList table {
+		width: 100%; /* tabela ocupa toda a tela */
+		font-size: 12px; /* reduz o tamanho da fonte */
+	}
+	
+	#usuariosList th,
+	#usuariosList {
+		padding: 6px 8px; /* reduz padding para caber na tela */
+		white-space: normal; /* permite quebra de linha dentro da célula se necessário */
+	}
+	
+	#usuariosList th, #usuariosList td {
+		text-align: left;
+	}
+	#usuariosList button {
+		padding: 3px 6px; /* botao menor para caber */
+		font-size: 10px;
+	}
+}

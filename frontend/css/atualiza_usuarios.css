@@ -1,0 +1,80 @@
+/* Reset básico */
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: Arial, sans-serif;
+}
+
+body {
+	background: #f5f6fa;
+	color: #333;
+}
+
+/* Container central */
+.container {
+	max-width: 420px;
+	margin: 60px auto;
+	background: #fff;
+	padding: 30px 25px;
+	border-radius: 16px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Titulo */
+.container h2 {
+	text-align: center;
+	margin-bottom: 25px;
+	color: #2c3e50;
+}
+
+/* Inputs */
+.container form input,
+.container form select {
+	width: 100%;
+	padding: 12px;
+	margin-bottom: 15px;
+	border-radius: 10px;
+	border: 1px solid #ccc;
+	outline: none;
+	transition: border-color 0.2s;
+}
+
+.container form input:focus,
+.container form select:focus {
+	border-color: #3498db;
+}
+
+/* Botão */
+.container form button {
+	justify-self: center;
+	padding: 10px 20px;
+	background: #3498db;
+	color: #fff;
+	padding: 14px;
+	border: none;
+	border-radius: 10px;
+	font-size: 16px;
+	cursor: pointer;
+	transition: background 0.3s;
+}
+
+.container form button:hover {
+	background: #2980b9;
+}
+
+/* Mensagem de feedback */
+#mensagem {
+	margin-top: 15px;
+	text-align: center;
+	font-size: 14px;
+	color: #27ae60; /* verde de sucesso */
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+	.container {
+		margin: 30px 15px;
+		padding: 20px;
+	}
+}

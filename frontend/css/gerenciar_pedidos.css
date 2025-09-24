@@ -1,0 +1,139 @@
+/* ===== Estilo geral da página de pedidos ===== */
+#paginaPedidos {
+	max-width: 80%;
+	margin: 0 auto;
+	padding: 20px;
+	font-family: Arial, sans-serif;
+	line-height: 1.6; /* melhora a legibidade */
+}
+
+#paginaPedidos h2,
+#paginaPedidos h3,
+#paginaPedidos h4 {
+	color: #333;
+	margin-top: 30px; /* espaço antes do título */
+	margin-bottom: 15px; /* espaço depois do título */
+}
+
+/* Deixa o primeiro título (h2) mais separado do topo */
+#paginaPedidos h2:first-of-type {
+	margin-top: 0;
+}
+
+/* Espaço específico para o bloco de pedidos cadastrados */
+#listaPedidos {
+	margin-top: 25px;
+}
+
+/* ===== Formulário de novo pedido ===== */
+#formPedido {
+	background: #f7f7f7;
+	padding: 15px;
+	border-radius: 8px;
+	margin-bottom: 30px;
+}
+
+#formPedido input,
+#formPedido select {
+	display: block;
+	width: 100%;
+	padding: 10px;
+	margin-bottom: 12px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+}
+
+#formPedido button {
+	background: #d32f2f;
+	color: #fff;
+	border: none;
+	padding: 10px 16px;
+	border-radius: 6px;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+#formPedido button:hover {
+	background: #b71c1c;
+}
+
+/* ===== Tabelas de pedidos e itens ===== */
+#listaPedidos table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 10px;
+	margin-bottom: 20px;
+}
+
+#listaPedidos th,
+#listaPedidos td {
+	border: 1px solid #ccc;
+	padding: 10px;
+	text-align: left;
+	word-break: break-word;
+}
+
+#listaPedidos th {
+	background: #eee;
+	color: #333;
+}
+
+#listaPedidos td button {
+	margin-right: 5px;
+	background: #1976d2;
+	color: #fff;
+	border: none;
+	padding: 5px 10px;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+#listaPedidos td button.deletar {
+	background: #d32f2f;
+}
+
+#listaPedidos td button:hover {
+	opacity: 0.9;
+}
+
+/* ===== Responsividade: celular ===== */
+@media (max-width: 768px) {
+	#listaPedidos table,
+	#listaPedidos thead,
+	#listaPedidos tbody,
+	#listaPedidos th,
+	#listaPedidos td,
+	#listaPedidos tr {
+		display: block;
+		width: 100%;
+	}
+	
+	#listaPedidos thead {
+		display: none; /* some o cabeçalgo em telas pequenas */
+	}
+	
+	#listaPedidos tr {
+		margin-bottom: 15px;
+		border: 1px solid #ccc;
+		border-radius: 8px;
+		overflow: hidden;
+	}
+	
+	#listaPedidos td {
+		display: flex;
+		justify-content: space-between;
+		padding: 8px 10px;
+		border: none;
+		border-bottom: 1px solid #eee;
+	}
+	
+	#listaPedidos td:last-child {
+		border-bottom: none;
+	}
+	
+	#listaPedidos td::before {
+		content: attr(data-label);
+		font-weight: bold;
+		color: #555;
+	}
+}

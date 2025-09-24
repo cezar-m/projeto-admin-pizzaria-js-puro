@@ -1,0 +1,83 @@
+/* Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	background: #f2f2f2; /* Cinza claro */
+	color: #333;
+}
+
+/* Container */
+.container  {
+	background: #fff;
+	padding: 2rem;
+	border-radius: 12px;
+	box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+	max-width: 400px;
+	width: 100%;
+	text-align: center;
+}
+
+/* Títulos */
+.container h2 {
+	margin-bottom: 0.5rem;
+	color: #3f37c9;
+}
+
+.container p {
+	margin-bottom: 1rem;
+	font-size: 0.95rem;
+	color: #666;
+}
+
+/* Inputs */
+form input {
+	width: 100%;
+	padding: 12px;
+	margin-bottom: 1rem;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	font-size: 0.95rem;
+	outline: none;
+	transition: border 0.3s, box-shadow 0.3s;
+}
+
+form input:focus {
+	border-color: #6c63ff;
+	box-shadow: 0 0 5px rgba(108, 99, 255, 0.5);
+}
+
+/* Botão */
+form button {
+	justify-self: center;
+	padding: 10px 20px;
+	background: #6c63ff;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	font-size: 1rem;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background 0.3s, transform 0.2s;
+}
+
+form button:hover {
+	background: #3f37c9;
+	transform: scale(1.02);
+}
+
+/* Mensagem */
+#mensagem {
+	margin-top: 1rem;
+	font-size: 0.95rem;
+	font-weight: bold;
+}

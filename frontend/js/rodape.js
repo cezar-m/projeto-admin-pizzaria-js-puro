@@ -1,0 +1,1 @@
+window.rodape = `<p>© 2025 Pizzaria</p>`;
